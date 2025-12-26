@@ -1,0 +1,163 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+h1 {
+    /* text-align: center; */
+    margin-top: 20px;
+}
+
+ul {
+    list-style-type: none;
+    margin-right: 50px;
+    padding: 0;
+    text-align: right;
+}
+.logout a {
+    background-color: rgba(0, 0, 0 0.5);
+    color: #ff8585;
+
+}
+
+#calendar-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 20px;
+}
+
+#calendar-header button {
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#calendar-month-year {
+    padding: 0 10px;
+}
+
+.month {
+    padding: auto;
+    margin: 0;
+    background-color: none;
+}
+
+#calendar-header-weekdays {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+    padding: 20px 20px 0 20px;
+}
+
+.weekday {
+    background-color: #ddd;
+    text-align: center;
+}
+
+.weekday.sunday {
+    color: red; /* 日曜日の曜日表示を青に */
+}
+
+.weekday.saturday {
+    color: blue; /* 土曜日の曜日表示を青に */
+}
+
+.day {
+    position: relative;
+    height: 100px;
+    min-height: 100px;
+    overflow: hidden;
+    padding: 5px;
+}
+
+#calendar {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+    padding: 20px;
+}
+
+#calendar div {
+    padding: 20px;
+    background-color: white;
+    text-align: center;
+    border: 1px solid #ddd;
+    cursor: pointer;
+}
+
+.event {
+    text-size-adjust: 2px;
+    justify-content: center;
+    text-align: center;
+}
+
+#event-form {
+    box-sizing: border-box;
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#event-form input, #event-form textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+#form-wrop{
+    position: fixed;
+    top:0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: rgba(0,0,0,0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media (max-width: 768px) {
+    
+    ul.logout {
+        margin-right: 0;
+        text-align: center;
+    }
+
+    #calendar-header {
+        flex-direction: column ; 
+        margin-left: 0;
+    }
+
+    #calendar-header button {
+        margin-bottom: 10px; 
+    }
+
+    #calendar-header-weekdays {
+        display: block; 
+        grid-template-columns: none; 
+        gap: 0; 
+        padding: 0;
+    }
+    #calendar {
+        display: block; 
+        grid-template-columns: none; 
+        padding: 0;
+    }
+
+    #calendar div {
+
+        padding: 10px;
+        background-color: white;
+        text-align: center;
+        border: 1px solid #ddd;
+        cursor: pointer;
+        box-sizing: border-box;
+    }
+}
